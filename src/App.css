@@ -1,38 +1,124 @@
-.App {
+/* App Container and Header (No changes here) */
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--container-color);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.app-header {
   text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--primary-accent);
+  padding-bottom: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app-header h1 {
+  font-size: 2.5rem;
+  color: #fff;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app-header p {
+  font-size: 1rem;
+  color: var(--text-muted);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Form Styling (No changes here) */
+.add-form {
   display: flex;
-  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.add-form input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 2px solid var(--primary-accent);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.add-form input:focus {
+  outline: none;
+  border-color: var(--secondary-accent);
+  box-shadow: 0 0 10px var(--secondary-accent);
+}
+
+/* --- UPDATED SECTION --- */
+/* General Button Styling */
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex; /* Helps align icons and text */
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* Specific button styles */
+.btn.btn-submit {
+  background-color: var(--primary-accent);
+  color: #fff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn.btn-submit:hover {
+  background-color: #1a4f8a;
+  transform: translateY(-2px);
+}
+
+.btn.btn-delete {
+  background: none;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  padding: 5px;
+}
+
+.btn.btn-delete:hover {
+  color: var(--secondary-accent);
+  transform: scale(1.2);
+}
+/* --- END OF UPDATED SECTION --- */
+
+
+/* Task List Styling (No changes here) */
+.task-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--background-color);
+  padding: 15px 20px;
+  border-radius: 8px;
+  border-left: 5px solid var(--primary-accent);
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.task-item span {
+  font-size: 1.1rem;
+}
+
+.no-tasks {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  padding: 20px;
 }
